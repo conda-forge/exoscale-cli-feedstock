@@ -1,5 +1,5 @@
 context:
-  version: "1.105.0"
+  version: "1.106.0"
 
 package:
   name: exoscale-cli
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/exoscale/cli/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 7b31c330735c9477f4d2315fa6150262257a837e6b56bb4dd86636c3fc4b4f33
+  sha256: 3b48115c9125114bf158aef5946e0c8e7007136455b0513a06f0432f30282a6d
   target_directory: src
 
 build:
